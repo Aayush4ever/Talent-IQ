@@ -41,7 +41,7 @@ if (ENV.NODE_ENV === "production") {
 const startServer = async () => {
   try {
     await connectDB();
-    app.listen(ENV.PORT, () => console.log("Server is running on port:", ENV.PORT));
+    app.listen(ENV.PORT, () => console.log("Server is running on port:", ENV.PORT||3000));
   } catch (error) {
     console.error("💥 Error starting the server", error);
   }
